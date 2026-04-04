@@ -1,3 +1,3 @@
 # Random Words Generator 
 
-This is a simple dummy project written in python that generates random words. Made for Hack Club, specifically flavortown 
+A simple python program that generates random words or even gibberish ones based on how many letters that are there in a word. Made for Hack Club, specifically for flavortown 
