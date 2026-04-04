@@ -13,7 +13,7 @@ pip install -r requirements.txt
 python3 main.py
 ```
 Requirements:
-`libxcb-cursor0` and `python3-pyqt6` packages are required for the program to work
+`libxcb-cursor0` and `python3-pyqt6` packages are required for the program to work depending on your linux distro
 
 ## Windows
 ```
