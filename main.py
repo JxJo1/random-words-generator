@@ -117,7 +117,7 @@ try:
       print("\nNon-Gui mode selected!")
       isGui = False
       try:
-        ans = input("How many letters do you want in a word?\n1. Three\n2. Four\n3. Five\n")
+        ans = input("How many random letters do you want in a word?\n1. Three\n2. Four\n3. Five\n")
         word = generateRandomWord(ans, isGui)
         if ans.isdigit() and ans == "1": 
           print(f"{word}")
